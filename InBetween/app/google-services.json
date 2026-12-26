@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "43082112387",
+    "project_id": "inbetween-52359",
+    "storage_bucket": "inbetween-52359.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:43082112387:android:698d08a7819dfe2edb2ab6",
+        "android_client_info": {
+          "package_name": "com.example.inbetween"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2Ot9_vXr35Wv_kxldtwy4daQB4XrwWQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
