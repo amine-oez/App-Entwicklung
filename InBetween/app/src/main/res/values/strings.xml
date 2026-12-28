@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">InBetween</string>
+
+    <!-- Texte für den Login-Screen -->
+    <string name="login_subtitle">Gemeinsam unterwegs in Berlin</string>
+    <string name="hint_email">E-Mail</string>
+    <string name="hint_password">Passwort</string>
+    <string name="button_login">Anmelden</string>
+    <string name="link_register">Noch kein Konto? Jetzt registrieren</string>
 </resources>
